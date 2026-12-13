@@ -1,0 +1,1 @@
+ALTER TABLE public.teachers ADD COLUMN payment_method text, ADD COLUMN account_number text;

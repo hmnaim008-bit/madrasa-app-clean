@@ -1,0 +1,1 @@
+ALTER TABLE public.transactions ADD COLUMN fee_month integer, ADD COLUMN fee_year integer;

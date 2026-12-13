@@ -1,0 +1,28 @@
+{
+  "name": "সাটুরিয়া মডেল মাদ্রাসা",
+  "short_name": "সাটুরিয়া মাদ্রাসা",
+  "description": "ছাত্র, হাজিরা, সবক, ফলাফল ও হিসাব ব্যবস্থাপনা",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "bn",
+  "dir": "ltr",
+  "theme_color": "#065f46",
+  "background_color": "#065f46",
+  "icons": [
+    {
+      "src": "/icons/madrasa-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/madrasa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

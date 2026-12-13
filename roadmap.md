@@ -1,0 +1,14 @@
+# Roadmap
+- [x] Marks entry: per-class subject list, all subjects as columns, save all at once
+- [x] Teachers: payment method & account number in form, list, salary tab, pay slip
+- [x] Guardian portal: login tabs + parent dashboard (sabak, attendance, fees, results)
+- [x] Public bilingual Privacy Policy at /privacy-policy with saved madrasa details and login footer link
+- [x] Verify signed-out access, saved contact/logo, and mobile layout (browser checks pass; visual review tool unavailable)
+- [ ] Add production PWA manifest, madrasa logo icons, and preview-safe service worker
+- [ ] Audit named forms for pending labels and Bengali failure feedback
+- [ ] Verify PWA output, key exposure, tests, and security findings
+- [ ] Optimize low-end mobile rendering, theme, and image compression
+- [ ] Add compressed student photos to admission, lists, attendance, and results
+- [ ] Confirm fast class-wide attendance and result workflows with bulk printing
+- [ ] Add admin/teacher roles, teacher assignments, and a restricted teacher dashboard
+- [ ] Add printable Bengali student/teacher certificates and official letters
